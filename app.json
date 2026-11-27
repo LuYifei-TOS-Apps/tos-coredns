@@ -1,0 +1,33 @@
+{
+  "id": "coredns",
+  "recipe": "coredns-v1",
+  "version": "1.15.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-coredns#readme",
+  "official": "https://coredns.io/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "CoreDNS",
+      "auth": "CoreDNS contributors",
+      "descript": "Run a DNS server with configurable zones and plugins.",
+      "important": "Uses TCP and UDP port 19232 on NAS loopback. The starter configuration serves local records.",
+      "release_note": "First TOS release with a persistent Corefile and a local DNS example."
+    },
+    "zh-cn": {
+      "name": "CoreDNS",
+      "auth": "CoreDNS 贡献者",
+      "descript": "在 NAS 上运行可配置域区和插件的 DNS 服务器。",
+      "important": "TCP 和 UDP 均绑定 NAS 本机回环端口 19232。初始配置提供本地 DNS 记录。",
+      "release_note": "首次发布 TOS 版本，提供持久化 Corefile 和本地 DNS 示例。"
+    },
+    "zh-hk": {
+      "name": "CoreDNS",
+      "auth": "CoreDNS 貢獻者",
+      "descript": "在 NAS 上執行可設定區域及外掛程式的 DNS 伺服器。",
+      "important": "TCP 和 UDP 均綁定 NAS 本機迴環連接埠 19232。初始設定提供本機 DNS 記錄。",
+      "release_note": "首次發佈 TOS 版本，提供持久化 Corefile 與本機 DNS 範例。"
+    }
+  }
+}
